@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="21">
+      <module name="sergey-novikov-courses.core.database" target="21" />
+      <module name="sergey-novikov-courses.core.network" target="21" />
+      <module name="sergey-novikov-courses.core.ui" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
